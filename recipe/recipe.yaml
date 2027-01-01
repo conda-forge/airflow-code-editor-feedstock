@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-code-editor
-  version: "8.3.2"
+  version: "8.3.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/airflow_code_editor-${{ version }}.tar.gz
-  sha256: cdd4a12bf292c53fb93bd7d995864b631aa8cfcb934d93ceffb1a1e66c81938e
+  sha256: 866dba9011d10d92ed84878f32af3c3afb863baac1555206e5c77f8ed87da3a3
 
 build:
   number: 0
